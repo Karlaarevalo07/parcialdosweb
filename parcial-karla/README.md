@@ -1,73 +1,52 @@
-# React + TypeScript + Vite
+# SPA de Mensajes con React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto es una aplicación de mensajes construida con React, Vite y TypeScript. Permite listar, buscar, crear, editar y eliminar mensajes de manera sencilla y rápida.
 
-Currently, two official plugins are available:
+## Demo en línea
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Puedes ver la aplicación funcionando aquí:
+[https://graceful-bombolone-5191b4.netlify.app/](https://graceful-bombolone-5191b4.netlify.app/)
 
-## React Compiler
+## Requisitos
+- Node.js >= 16
+- npm o yarn
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Instalación
 
-## Expanding the ESLint configuration
+1. Clona el repositorio:
+   ```bash
+   git clone https://github.com/Karlaarevalo07/parcialdosweb.git
+   cd parcial-karla
+   ```
+2. Instala las dependencias:
+   ```bash
+   npm install
+   # o
+   yarn install
+   ```
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Ejecución en desarrollo
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+npm run dev
+# o
+yarn dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Abre [http://localhost:5173](http://localhost:5173) en tu navegador para ver la app.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Estructura principal
+- `src/pages/Home.tsx`: Página principal con la lista de mensajes.
+- `src/components/`: Componentes reutilizables (tabla, formulario, paginación, etc).
+- `src/app/router.tsx`: Configuración de rutas.
+- `src/styles/globals.css`: Estilos globales modernos.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## Publicación
+La app está publicada en Netlify:
+[https://graceful-bombolone-5191b4.netlify.app/](https://graceful-bombolone-5191b4.netlify.app/)
+
+## Autor
+Karla Arevalo
+
+---
+¡Si tienes dudas o sugerencias, puedes abrir un issue o contactar por GitHub!
